@@ -1,0 +1,7 @@
+datasets==2.21.0
+pandas==2.2.3
+sacrebleu==2.4.3
+scikit-learn==1.5.2
+sentencepiece==0.2.0
+torch==2.4.1
+transformers==4.44.2
